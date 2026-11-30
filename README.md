@@ -4,14 +4,14 @@ Windows 11 x64向けの日本語ファイラーです。タブ付きのファイ
 
 ## ダウンロード
 
-現在の公開版は **v0.2.83 / Windows 11 x64** です。
+現在の公開版は **v0.2.84 / Windows 11 x64** です。
 
-- **[最新版をダウンロード（ランタイム非同梱ZIP）](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.83/FileBrowserR-v0.2.83-win-x64.zip)**
-- [ZIPのSHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.83/FileBrowserR-v0.2.83-win-x64.sha256)
-- [更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.83) · [過去バージョン](https://github.com/mezon-web/FileBrowserR-Releases/releases)
+- **[最新版をダウンロード（ランタイム非同梱ZIP）](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.84/FileBrowserR-v0.2.84-win-x64.zip)**
+- [ZIPのSHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.84/FileBrowserR-v0.2.84-win-x64.sha256)
+- [更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.84) · [過去バージョン](https://github.com/mezon-web/FileBrowserR-Releases/releases)
 - [詳しい使い方](使い方.md)
 
-左右2分割では、操作中のファイルペインのタブ帯に青い上線と淡い青の背景が出ます。お気に入りは、ホバー中または選択中の行の右端に出る「×」から、その行の登録を削除できます。
+フォルダー比較の既定の配置を「左右2ペイン」にしました。すでに保存した配置がある場合は、選んだ配置で開きます。
 
 **[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)が必要です。** .NET本体は同梱していません。アプリの依存DLLは`FileBrowserR.exe`へ内包し、表示は日本語のみです。
 
@@ -19,7 +19,7 @@ Windows 11 x64向けの日本語ファイラーです。タブ付きのファイ
 
 1. .NET 10 Desktop Runtime x64をインストールします。
 2. ZIPを新しいフォルダーへ展開します。
-3. `FileBrowserR-v0.2.83-win-x64`内の`FileBrowserR.exe`を起動します。
+3. `FileBrowserR-v0.2.84-win-x64`内の`FileBrowserR.exe`を起動します。
 
 通常のファイル操作と機能表示は一般ユーザー権限で動作します。管理者のディスクスキャンや温度取得は、機能内で明示的に選んだときだけ専用ワーカーを起動します。ドライバーの自動導入や、Windowsの既定ファイラー・関連付けの変更は行いません。
 
@@ -37,7 +37,7 @@ Windows 11 x64向けの日本語ファイラーです。タブ付きのファイ
 
 左端のアイコンでツリー・お気に入り・履歴を開閉できます。左右2分割では、操作対象のペインの現在地へツリーが追従します。右端の機能アイコンは再クリックでペインを収納し、もう一度押すと状態を保って開きます。分離ウィンドウのアイコンは前面化します。アイコンは上下へドラッグして並べ替えできます。
 
-左右にフォルダーを開いている場合は、上部の「左右を比較」で直接比較できます。比較一覧は左右2ペイン／統合、ツリー／ファイルのみを切り替えられます。フォルダーや、書庫内比較を有効にした書庫は一覧上で展開できます。表示項目・列は一覧上で、比較方法や書庫内比較などの条件は「比較設定…」で変更します。
+左右にフォルダーを開いている場合は、上部の「左右を比較」で直接比較できます。比較一覧の「配置」で左右2ペインと統合一覧を、「一覧」でツリー形式とファイルのみを切り替えられます。フォルダーや、書庫内比較を有効にした書庫は一覧上で展開できます。表示項目・列は一覧上で、比較方法や書庫内比較などの条件は「比較設定…」で変更します。
 
 ランチャーでは、登録項目をドラッグして並べ替えられます。空き領域の右クリックで登録や配置の取り消し、項目の右クリックで編集やグループ移動ができます。
 
@@ -64,8 +64,8 @@ FileBrowserR.exe --portable
 ## ファイルの確認
 
 ```powershell
-Get-FileHash .\FileBrowserR-v0.2.83-win-x64.zip -Algorithm SHA256
-Get-Content .\FileBrowserR-v0.2.83-win-x64.sha256
+Get-FileHash .\FileBrowserR-v0.2.84-win-x64.zip -Algorithm SHA256
+Get-Content .\FileBrowserR-v0.2.84-win-x64.sha256
 ```
 
 ## 同梱ファイル
@@ -74,6 +74,7 @@ Get-Content .\FileBrowserR-v0.2.83-win-x64.sha256
 
 ## 更新履歴
 
+- [v0.2.84 — フォルダー比較の既定を左右2ペインに変更](release-notes/v0.2.84.md)
 - [v0.2.83 — 2画面の操作先表示とお気に入り削除を改善](release-notes/v0.2.83.md)
 
 - [v0.2.82 — 機能ペインを開くときのフォーカスを調整](release-notes/v0.2.82.md)
