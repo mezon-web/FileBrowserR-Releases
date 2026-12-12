@@ -4,14 +4,14 @@ Windows 11 x64向けの日本語ファイラーです。タブ付きのファイ
 
 ## ダウンロード
 
-現在の公開版は **v0.2.84 / Windows 11 x64** です。
+現在の公開版は **v0.2.85 / Windows 11 x64** です。
 
-- **[最新版をダウンロード（ランタイム非同梱ZIP）](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.84/FileBrowserR-v0.2.84-win-x64.zip)**
-- [ZIPのSHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.84/FileBrowserR-v0.2.84-win-x64.sha256)
-- [更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.84) · [過去バージョン](https://github.com/mezon-web/FileBrowserR-Releases/releases)
+- **[最新版をダウンロード（ランタイム非同梱ZIP）](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.zip)**
+- [ZIPのSHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.sha256)
+- [更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.85) · [過去バージョン](https://github.com/mezon-web/FileBrowserR-Releases/releases)
 - [詳しい使い方](使い方.md)
 
-フォルダー比較の既定の配置を「左右2ペイン」にしました。すでに保存した配置がある場合は、選んだ配置で開きます。
+通常起動でもEXEの隣の `UserData` に設定を保存します。ヘルプに「詳しい使い方」と「このアプリについて」を追加しました。
 
 **[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)が必要です。** .NET本体は同梱していません。アプリの依存DLLは`FileBrowserR.exe`へ内包し、表示は日本語のみです。
 
@@ -19,7 +19,7 @@ Windows 11 x64向けの日本語ファイラーです。タブ付きのファイ
 
 1. .NET 10 Desktop Runtime x64をインストールします。
 2. ZIPを新しいフォルダーへ展開します。
-3. `FileBrowserR-v0.2.84-win-x64`内の`FileBrowserR.exe`を起動します。
+3. `FileBrowserR-v0.2.85-win-x64`内の`FileBrowserR.exe`を起動します。
 
 通常のファイル操作と機能表示は一般ユーザー権限で動作します。管理者のディスクスキャンや温度取得は、機能内で明示的に選んだときだけ専用ワーカーを起動します。ドライバーの自動導入や、Windowsの既定ファイラー・関連付けの変更は行いません。
 
@@ -59,13 +59,13 @@ FileBrowserR.exe --portable
 
 ## 設定と更新
 
-設定画面はメニューバーの「ヘルプ」の右にある「設定」、または「ツール」の「設定…」から開けます。通常の設定はWindowsのユーザー別アプリデータへ保存します。`--portable`ではEXEの隣の`UserData`を使います。更新時はアプリを終了し、新しいZIPを別のフォルダーへ展開してください。設定・履歴を含む`UserData`を他の人へ配布しないでください。
+設定画面はメニューバーの「ヘルプ」の右にある「設定」、または「ツール」の「設定…」から開けます。通常起動でも `--portable` 指定時でも、設定・履歴・ランチャー登録は `FileBrowserR.exe` の隣の `UserData` に保存します。書き込み可能なフォルダーへ展開してください。旧版の `%LOCALAPPDATA%\FileBrowserR` は読み込まず、移行や削除も行いません。既存の `UserData` がなければ初期状態で起動します。今後の更新時はアプリを終了してから、必要に応じて `UserData` を新しいEXEの隣にコピーしてください。 個人データを含むため、ほかの人に配布しないでください。
 
 ## ファイルの確認
 
 ```powershell
-Get-FileHash .\FileBrowserR-v0.2.84-win-x64.zip -Algorithm SHA256
-Get-Content .\FileBrowserR-v0.2.84-win-x64.sha256
+Get-FileHash .\FileBrowserR-v0.2.85-win-x64.zip -Algorithm SHA256
+Get-Content .\FileBrowserR-v0.2.85-win-x64.sha256
 ```
 
 ## 同梱ファイル
@@ -74,6 +74,7 @@ Get-Content .\FileBrowserR-v0.2.84-win-x64.sha256
 
 ## 更新履歴
 
+- [v0.2.85 — 設定保存先の統一とヘルプの改善](release-notes/v0.2.85.md)
 - [v0.2.84 — フォルダー比較の既定を左右2ペインに変更](release-notes/v0.2.84.md)
 - [v0.2.83 — 2画面の操作先表示とお気に入り削除を改善](release-notes/v0.2.83.md)
 
