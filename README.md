@@ -1,19 +1,14 @@
 # FileBrowserR
 
-Windows 11 x64向けの日本語ファイラーです。タブ付きのファイル一覧と左右2分割、フォルダー・テキスト比較、ランチャー、ディスク使用量、メモリマップ、音量ミキサー、システムモニターをまとめています。
+左右にフォルダーを並べ、ファイルの整理や内容の比較ができるWindows向けの日本語ファイラーです。タブやランチャーのほか、ディスク使用量、メモリマップ、音量ミキサー、システムモニターも備えています。
 
-## ダウンロード
+> 旧版の `%LOCALAPPDATA%\FileBrowserR` にある設定や履歴は自動移行されません。
 
-現在の公開版は **v0.2.85 / Windows 11 x64** です。
+**[本体をダウンロード](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.zip)**　｜　v0.2.85・Windows 11 x64・ZIP・約9.8 MB
 
-- **[最新版をダウンロード（ランタイム非同梱ZIP）](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.zip)**
-- [ZIPのSHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.sha256)
-- [更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.85) · [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/FileBrowserR-Releases/releases)
-- [詳しい使い方](使い方.md)
+[使い方](使い方.md)　｜　[更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.85)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/FileBrowserR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.sha256)
 
-通常起動でもEXEの隣の `UserData` に設定を保存します。ヘルプに「詳しい使い方」と「このアプリについて」を追加しました。
-
-**[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)が必要です。** .NET本体は同梱していません。アプリの依存DLLは`FileBrowserR.exe`へ内包し、表示は日本語のみです。
+[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。ランタイムは同梱していません。アプリの依存DLLは `FileBrowserR.exe` に内包しています。
 
 ## 画面イメージ
 
@@ -69,7 +64,12 @@ FileBrowserR.exe --portable
 
 ## 設定と更新
 
-設定画面はメニューバーの「ヘルプ」の右にある「設定」、または「ツール」の「設定…」から開けます。通常起動でも `--portable` 指定時でも、設定・履歴・ランチャー登録は `FileBrowserR.exe` の隣の `UserData` に保存します。書き込み可能なフォルダーへ展開してください。旧版の `%LOCALAPPDATA%\FileBrowserR` は読み込まず、移行や削除も行いません。既存の `UserData` がなければ初期状態で起動します。今後の更新時はアプリを終了してから、必要に応じて `UserData` を新しいEXEの隣にコピーしてください。 個人データを含むため、ほかの人に配布しないでください。
+設定画面はメニューバーの「ヘルプ」の右にある「設定」、または「ツール」の「設定…」から開けます。
+
+通常起動でも `--portable` 指定時でも、設定・履歴・ランチャー登録は `FileBrowserR.exe` の隣の `UserData` に保存します。
+
+- **従来の保存先を使っていた場合**　`%LOCALAPPDATA%\FileBrowserR` のデータは読み込まず、そのまま残します。`UserData` がなければ初期状態で起動します。
+- **すでにUserDataがある場合**　アプリを終了してから、フォルダーごと新しいEXEの隣にコピーしてください。履歴などの個人データを含むため、ほかの人に配布しないでください。
 
 ## ファイルの確認
 
@@ -81,3 +81,7 @@ Get-Content .\FileBrowserR-v0.2.85-win-x64.sha256
 ## 同梱ファイル
 
 展開したフォルダーには、`FileBrowserR.exe`、`使い方.md`、`licenses` フォルダーが入っています。`licenses` には「ライセンス一覧.md」と「ライセンス全文.txt」を収録しています。
+
+## クレジット
+
+開発・発行　Mezon-R　｜　© 2026 Mezon-R
