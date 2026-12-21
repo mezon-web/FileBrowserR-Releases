@@ -1,10 +1,10 @@
-# FileBrowserR
+# FileBrowserR（プレビュー版）
 
 左右にフォルダーを並べ、ファイルの整理や内容の比較ができるWindows向けの日本語ファイラーです。タブやランチャーのほか、ディスク使用量、メモリマップ、音量ミキサー、システムモニターも備えています。
 
 > 旧版の `%LOCALAPPDATA%\FileBrowserR` にある設定や履歴は自動移行されません。
 
-**[本体をダウンロード](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.zip)**　｜　v0.2.85・Windows 11 x64・ZIP・約9.8 MB
+**[プレビュー版をダウンロード](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.zip)**　｜　v0.2.85・Windows 11 x64・ZIP・約9.8 MB
 
 [使い方](使い方.md)　｜　[更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.85)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/FileBrowserR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.sha256)
 
@@ -85,3 +85,7 @@ Get-Content .\FileBrowserR-v0.2.85-win-x64.sha256
 ## クレジット
 
 開発・発行　Mezon-R　｜　© 2026 Mezon-R
+
+---
+
+**[Mezon-R 総合カタログ](https://github.com/mezon-web)**　ほかのゲームやWindowsアプリを画像付きで紹介しています。
