@@ -1,4 +1,4 @@
-# FileBrowserR（プレビュー版）
+# FileBrowserR（プレビュー版）　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=RmlsZUJyb3dzZXJS)</sup></sub>
 
 左右にフォルダーを並べ、ファイルの整理や内容の比較ができるWindows向けの日本語ファイラーです。タブやランチャーのほか、ディスク使用量、メモリマップ、音量ミキサー、システムモニターも備えています。
 
@@ -6,7 +6,7 @@
 
 **[プレビュー版をダウンロード](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.zip)**　｜　v0.2.85・Windows 11 x64・ZIP・約9.8 MB
 
-[使い方](使い方.md)　｜　[更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.85)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/FileBrowserR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.sha256)
+<sup>[使い方](使い方.md)　｜　[更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.85)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/FileBrowserR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.85/FileBrowserR-v0.2.85-win-x64.sha256)</sup>
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。ランタイムは同梱していません。アプリの依存DLLは `FileBrowserR.exe` に内包しています。
 
