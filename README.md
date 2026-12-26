@@ -4,9 +4,9 @@
 
 > 旧版の `%LOCALAPPDATA%\FileBrowserR` にある設定や履歴は自動移行されません。
 
-**[プレビュー版をダウンロード](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.86/FileBrowserR-v0.2.86-win-x64.zip)**　｜　v0.2.86・Windows 11 x64・ZIP・約9.9 MB
+**[プレビュー版をダウンロード](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.87/FileBrowserR-v0.2.87-win-x64.zip)**　｜　v0.2.87・Windows 11 x64・ZIP・約9.9 MB
 
-<sup>[使い方](使い方.md)　｜　[更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.86)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/FileBrowserR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.86/FileBrowserR-v0.2.86-win-x64.sha256)</sup>
+<sup>[使い方](使い方.md)　｜　[更新内容](https://github.com/mezon-web/FileBrowserR-Releases/releases/tag/v0.2.87)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/FileBrowserR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/FileBrowserR-Releases/releases/download/v0.2.87/FileBrowserR-v0.2.87-win-x64.sha256)</sup>
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。ランタイムは同梱していません。アプリの依存DLLは `FileBrowserR.exe` に内包しています。
 
@@ -20,7 +20,7 @@
 
 1. .NET 10 Desktop Runtime x64をインストールします。
 2. ZIPを新しいフォルダーへ展開します。
-3. `FileBrowserR-v0.2.86-win-x64`内の`FileBrowserR.exe`を起動します。
+3. `FileBrowserR-v0.2.87-win-x64`内の`FileBrowserR.exe`を起動します。
 
 通常のファイル操作と機能表示は一般ユーザー権限で動作します。管理者のディスクスキャンや温度取得は、機能内で明示的に選んだときだけ専用ワーカーを起動します。ドライバーの自動導入や、Windowsの既定ファイラー・関連付けの変更は行いません。
 
@@ -84,8 +84,8 @@ FileBrowserR.exe --compare "左のパス" "右のパス" --differences-only
 ## ファイルの確認
 
 ```powershell
-Get-FileHash .\FileBrowserR-v0.2.86-win-x64.zip -Algorithm SHA256
-Get-Content .\FileBrowserR-v0.2.86-win-x64.sha256
+Get-FileHash .\FileBrowserR-v0.2.87-win-x64.zip -Algorithm SHA256
+Get-Content .\FileBrowserR-v0.2.87-win-x64.sha256
 ```
 
 ## 同梱ファイル
